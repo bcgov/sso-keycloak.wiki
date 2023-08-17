@@ -20,6 +20,11 @@ New customers will now be added to one of the specially configured standard real
 
 <img src="https://user-images.githubusercontent.com/56739669/138940137-b8f939e2-3d8b-4083-b492-b96e219153c2.png" width="65%" height="50%">
 
+<img src="https://github.com/bcgov/sso-keycloak/assets/56739669/b8e900c1-7f88-4096-a1f1-e4f8356fedff.png" width="65%" height="50%">
+
+
+## Why a Custom Realm?
+<img src="https://github.com/bcgov/sso-keycloak/assets/56739669/cb6f0eb9-61bd-4cf9-95d5-4f9cbde24c33.png" width="65%" height="50%">
 
 # Authentication vs Authorization
 
