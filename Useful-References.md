@@ -41,6 +41,10 @@ Visit [this page](https://github.com/bcgov/sso-keycloak/discussions/136) to unde
 - https://tools.ietf.org/html/draft-parecki-oauth-browser-based-apps-02
 
 ### OIDC 101
+#### Links and material from August 2023 Iteration on OIDC Learning
+Example Repo: https://github.com/bcgov/keycloak-example-apps 
+<<PPTs from Jon and Nithin>>
+
 The following links are a good introduction or refresher to the OIDC standard.
 - [SAML2 vs JWT: Understanding OpenID Connect Part 1](https://medium.com/@robert.broeckelmann/saml2-vs-jwt-understanding-openid-connect-part-1-fffe0d50f953)
 - [SAML2 vs JWT: Understanding OpenID Connect Part 2](https://medium.com/@robert.broeckelmann/saml2-vs-jwt-understanding-openid-connect-part-2-f361ca867baa)
