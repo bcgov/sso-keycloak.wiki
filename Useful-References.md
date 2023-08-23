@@ -45,7 +45,7 @@ Visit [this page](https://github.com/bcgov/sso-keycloak/discussions/136) to unde
 Example Repo: https://github.com/bcgov/keycloak-example-apps 
 <<PPTs from Jon and Nithin>>
 
-[oidc-oauth-presentationk-beta.pptx](https://github.com/bcgov/sso-keycloak/files/12421113/oidc-oauth-presentationk-beta.pptx)
+[oidc-oauth-presentationk-beta.pptx](https://github.com/bcgov/sso-keycloak/files/12422946/oidc-oauth-presentationk-beta.pptx)
 
 The following links are a good introduction or refresher to the OIDC standard.
 - [SAML2 vs JWT: Understanding OpenID Connect Part 1](https://medium.com/@robert.broeckelmann/saml2-vs-jwt-understanding-openid-connect-part-1-fffe0d50f953)
