@@ -148,6 +148,7 @@ Pathfinder Team commits to acknowledging issue within 15 -30 mins and resolving 
 | April      |  0  | 0      | 0 | 0  |
 | May      |  3  | 3m14      | 3m14 | related to silver openshift upgrade  |
 | June     |  3  | 2m26      | 2m55 | 1 silver alert, gold upgrade on June 12 |
+| July     |  0  | 0m00s      | 0m00s | Ops genie did trigger some call out alerts but they were unrelated to stability. |
 
 #### 2022
 | Month      | Number of Alerts | Acknowledge Time | Response Time    |
@@ -171,6 +172,7 @@ Pathfinder Team commits to acknowledging issue within 15 -30 mins and resolving 
 | April      |  13 | 2m53s      | 7m49s | April 5 Prod fixes by us. April 11 uptime Global script execution timeout  |
 | May       |  23 | 7m41s      | 29m11s | May 24 CPU surge, May 28 STMS work, May 30 PVC warning  |
 | June      |  5 | 2m09s      | 2m36s | June 12 gold upgrade  |
+| July      |  12 | 2m41s      | 5m41s | July 5, July 11, July 25 - backup PV size warning, July 27 and 28 Had 'low pod' and 'cpu spike' warnings.  Resolved by cycling the pods.  Discussions with Redhat resolved the root issue.  |
 
 #### 2022
 | Month      | Number of Alerts | Acknowledge Time | Response Time    |
