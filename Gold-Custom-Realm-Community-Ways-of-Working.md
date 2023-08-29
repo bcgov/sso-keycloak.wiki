@@ -1,10 +1,38 @@
-Welcome community member, we have this page broken down into 2 sections: Who we are and your role as a Gold Custom Community Member and Guidelines we've jointly created with you
+Welcome community member, we have this page broken down into the following sections: 
+* Standard vs Custom Service
+* Custom Service
+   - Guidelines 
+   - Best practices 
+   - Common tool set  
+
+# Standard vs Custom Service
+
+### Standard Service
+![image](https://github.com/bcgov/sso-keycloak/assets/56739669/de2ba71f-04f3-4cbf-ab2c-955b29c9d86e)**via the [CSS App](https://bcgov.github.io/sso-requests), you configure your integration and the SSO team does the heavy lifting.**
+
+Included in service: 
+
+* Self registration
+* 20 minute access to a development, test and production environment (*)
+* Continuous improvement and bug fixes
+* Default settings
+* Architecture best practices
+* Access to developer support
+* 24/7 site reliability monitoring
+
+### Custom Service
+![image](https://github.com/bcgov/sso-keycloak/assets/56739669/2efae673-7068-4c0c-9597-4343759dddca)**Your team reaches out to us, then you configure your own realm.**
+
+Your responsibilities include:
+
+* Governance model and decisions
+* Infrastructure as code for event promotion
+* Access considerations
+* Migration of project teams that move ministires
+* Long term plan technical/dev ops support
 
 
-# Who is Who
-
-
-<img   width="600" alt="whoiswho_thumb-Screen Shot 2022-10-05 at 10 28 20 AM" src="https://user-images.githubusercontent.com/56739669/194124175-79085809-5161-4f70-93a3-b713e5114635.png">
+<!-- OLD IMAGE <img   width="600" alt="whoiswho_thumb-Screen Shot 2022-10-05 at 10 28 20 AM" src="https://user-images.githubusercontent.com/56739669/194124175-79085809-5161-4f70-93a3-b713e5114635.png"> -->
 
 # Community Guidelines & Best Practices
 
