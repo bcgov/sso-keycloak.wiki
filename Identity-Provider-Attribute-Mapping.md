@@ -11,7 +11,7 @@
 
 ## only gold
 
-[Another way to view this from a developer perspective](https://bcgov.github.io/sso-docs/guides/identity-mappers)
+[Another way to view this from a developer perspective](https://bcgov.github.io/sso-docs/advanced/Custom%20Realms/identity-mappers)
 
 ## Playground
 [Try our playground to see what comes in the payload with your client integration](https://bcgov.github.io/keycloak-example-apps/)
