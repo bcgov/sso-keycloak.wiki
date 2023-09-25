@@ -6,11 +6,6 @@
 * Any other attribute can be fetched by the app itself using [IDIM Web Services](https://sminfo.gov.bc.ca/)
 
 
-
-[Another way to view this from a developer perspective](https://github.com/bcgov/sso-keycloak/blob/dev/docs/migration-guide.md)
-
-## only gold
-
 [Another way to view this from a developer perspective](https://bcgov.github.io/sso-docs/advanced/Custom%20Realms/identity-mappers)
 
 ## Playground
