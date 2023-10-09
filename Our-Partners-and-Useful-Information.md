@@ -3,9 +3,11 @@
 ## Navigation
 - [What are identity providers, and which are available to BC Government?](#What-are-identity-providers)
 - [Azure IDIR and IDIR - What's the difference?](#Azure-IDIR-and-IDIR)
+- [BCeID and IDIR in same browser?](#are-you-trying-to-use-idir-and-bceid-in-the-same-browser)
 - [BC Service Card Integration](#BC-service-card-integration)
 - [Identity Provider Attribute Mapping](https://github.com/bcgov/sso-keycloak/wiki/Identity-Provider-Attribute-Mapping)
-- [BC Government Identity Standards aka IM/IT Identity Standards](https://www2.gov.bc.ca/gov/content/governments/services-for-government/policies-procedures/im-it-standards/find-a-standard#id_mgt)
+- [BC Government Identity Standards aka IM/IT Identity Standards](https://www2.gov.bc.ca/gov/content/governments/services-for-government/policies
+-procedures/im-it-standards/find-a-standard#id_mgt)
 
 
 ## What are identity providers?
