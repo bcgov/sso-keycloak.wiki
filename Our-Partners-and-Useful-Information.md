@@ -32,6 +32,11 @@ You can **learn** [here from our IDIR Partner](https://intranet.gov.bc.ca/thehub
 Also note if you get an error message similar to the one below, please ensure the end user has an BC Gov Azure IDIR account in order to gain access.
  <img width="380" height="300" src="https://user-images.githubusercontent.com/56739669/234470765-f3250a0a-7a62-4c42-b532-682351c0e103.png">
 
+## Are you trying to use IDIR and BCeID in the same browser?
+
+As we partner with the BC Gov Identity Partners of IDIR and BCeID please note in the same browser, you cannot have one tab logged in with IDIR and another with BCeID. An analogy to consider: TBD 
+
+
 
 
 ## BC Service Card Integration
