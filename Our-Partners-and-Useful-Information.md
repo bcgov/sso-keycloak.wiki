@@ -3,7 +3,7 @@
 ## Navigation
 - [What are identity providers, and which are available to BC Government?](#What-are-identity-providers)
 - [Azure IDIR and IDIR - What's the difference?](#Azure-IDIR-and-IDIR)
-- [BCeID and IDIR in same browser?](#are-you-trying-to-use-idir-and-bceid-in-the-same-browser)
+- [Common Login Errors](#common-login-errors)
 - [BC Service Card Integration](#BC-service-card-integration)
 - [Identity Provider Attribute Mapping](https://github.com/bcgov/sso-keycloak/wiki/Identity-Provider-Attribute-Mapping)
 - [BC Government Identity Standards aka IM/IT Identity Standards](https://www2.gov.bc.ca/gov/content/governments/services-for-government/policies
@@ -34,11 +34,17 @@ You can **learn** [here from our IDIR Partner](https://intranet.gov.bc.ca/thehub
 Also note if you get an error message similar to the one below, please ensure the end user has an BC Gov Azure IDIR account in order to gain access.
  <img width="380" height="300" src="https://user-images.githubusercontent.com/56739669/234470765-f3250a0a-7a62-4c42-b532-682351c0e103.png">
 
-## Are you trying to use IDIR and BCeID in the same browser?
+## Common Login Errors
 
-As we partner with the BC Gov Identity Partners of IDIR and BCeID please note in the same browser, you cannot have one tab logged in with IDIR and another with BCeID. An analogy to consider: TBD 
+### IDIR and BCeID in the same browser
 
+As we partner with the BC Gov Identity Partners of IDIR and BCeID please note in the same browser, you cannot have one tab logged in with IDIR and another with BCeID. 
 
+Please use a private browser by either using incognito or clearing your cache.
+
+### Other issues
+
+Please ensure you have tested with an incognito browser as mentioned above. If it is still an issue, reachout to use on [rocketchat](https://chat.developer.gov.bc.ca/channel/sso)
 
 
 ## BC Service Card Integration
