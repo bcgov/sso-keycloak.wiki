@@ -107,12 +107,13 @@ Join our monthly open demos as we share where we are going.
 
 
 
-
 # Metrics
-## Priority 1 aka Critical Impact to Service -- no end users can log into their apps connected to keycloak
+
+## 2023
+### Incidents
+#### Priority 1 aka Critical Impact to Service -- no end users can log into their apps connected to keycloak
 Pathfinder Team commits to acknowledging issue within 15 -20 mins and resolving as quickly as possible
-### # P1 Stats
-#### 2023
+##### P1 Stats 
 | Month      | Number of Alerts | Acknowledge Time | Resolve Time    | Notes |
 | :---        |     :----:   |   :----:   |          ---: |---: |
 | January      |  6 | 2min 11s       | 45m 26s  |  Jan 25 & Jan 24 - OCP Upgrade |
@@ -123,23 +124,9 @@ Pathfinder Team commits to acknowledging issue within 15 -20 mins and resolving 
 | June     |  1 | 0m01s       | 0m01s| June 12: CPU spike over 5, not outage, Gold Upgrade Day |
 | July     |  2 | 0m31s       | 4m09s| July 28: CPU spike over 5, and Idir login failure. Caused by CPU surge in the Keycloak Pods, discussion with RedHat to resolve root cause |
 
-#### 2022
-| Month      | Number of Alerts | Acknowledge Time | Resolve Time    | Notes |
-| :---        |     :----:   |   :----:   |          ---: |---: |
-| June      |  25 | 3m 43s       | 4m 10s  |   |
-| July   | 2| 8m 17s      | 9m 44ss      |  |
-| August   | 6 | 11m 37s        | 8h 45 m  |  _siteminder/network issue [Aug 5](https://chat.developer.gov.bc.ca/channel/sso?msg=FpfxtgJN9BEfMaenC)_  Aug 17 tbd |
-| September   | 19 | 9m 22s        | 30m 5s      | Sept 7, [sept 12](https://chat.developer.gov.bc.ca/channel/sso?msg=YpwwatnNGnTRc7q3J), [Sept 25](https://chat.developer.gov.bc.ca/channel/sso?msg=hWAzCD7GMM7Wyy2q7) |
-| October | 4 | 12m 31s        | 16m 37s      | oct 5, Oct 12 Oct 23 Oct 27|
-| November | 0 | 0       | 0   | 0|
-| December| 0 | 0       | 0   | 0|
-
-## Priority 3 aka Moderate Impact to Service --
+#### Priority 3 aka Moderate Impact to Service --
 Pathfinder Team commits to acknowledging issue within 15 -30 mins and resolving as quickly as possible
-### # P3 Stats
-
-
-#### 2023
+##### P3 Stats
 | Month      | Number of Alerts | Acknowledge Time | Resolve Time    | Notes |
 | :---        |     :----:   |   :----:   |          ---: |---: |
 | January      |  3 | 12 min52s      | 14m 19s  |  Jan 25 & Jan 24 - OCP Upgrade |
@@ -150,20 +137,10 @@ Pathfinder Team commits to acknowledging issue within 15 -30 mins and resolving 
 | June     |  3  | 2m26      | 2m55 | 1 silver alert, gold upgrade on June 12 |
 | July     |  0  | 0m00s      | 0m00s | Ops genie did trigger some call out alerts but they were unrelated to stability. |
 
-#### 2022
-| Month      | Number of Alerts | Acknowledge Time | Response Time    |
-| :---        |     :----:   |   :----:   |          ---: |
-| June      |  30 | 7m 32s       | 27m 23ss  |
-| July   | 2 |10m 55s   | 10m 58s      |
-| August   | 3 | 6m 5s       | 6m 34s      |
-| sept | 4 |3m 15s | 1 h 18m 46s | |
-| Oct   |  | |    |
-| Nov   |  | |    |
-| Dec   | 2 | 9m 8s|  20m 59s  |
 
-## Priority 4 aka Low Impact to Service -- 
+#### Priority 4 aka Low Impact to Service -- 
 Pathfinder Team commits to acknowledging issue within 15 -30 mins and resolving as quickly as possible
-#### 2023
+##### P4
 | Month      | Number of Alerts | Acknowledge Time | Resolve Time    | Notes |
 | :---        |     :----:   |   :----:   |          ---: |---: |
 | January      |  17 | 9min 56s    | 46m 15s  |  Jan 25 & Jan 24 - OCP Upgrade |
@@ -174,7 +151,35 @@ Pathfinder Team commits to acknowledging issue within 15 -30 mins and resolving 
 | June      |  5 | 2m09s      | 2m36s | June 12 gold upgrade  |
 | July      |  12 | 2m41s      | 5m41s | July 5, July 11, July 25 - backup PV size warning, July 27 and 28 Had 'low pod' and 'cpu spike' warnings.  Resolved by cycling the pods.  Discussions with Redhat resolved the root issue.  |
 
-#### 2022
+### Total mins of outages
+TBD
+
+### 2022
+#### P1
+| Month      | Number of Alerts | Acknowledge Time | Resolve Time    | Notes |
+| :---        |     :----:   |   :----:   |          ---: |---: |
+| June      |  25 | 3m 43s       | 4m 10s  |   |
+| July   | 2| 8m 17s      | 9m 44ss      |  |
+| August   | 6 | 11m 37s        | 8h 45 m  |  _siteminder/network issue [Aug 5](https://chat.developer.gov.bc.ca/channel/sso?msg=FpfxtgJN9BEfMaenC)_  Aug 17 tbd |
+| September   | 19 | 9m 22s        | 30m 5s      | Sept 7, [sept 12](https://chat.developer.gov.bc.ca/channel/sso?msg=YpwwatnNGnTRc7q3J), [Sept 25](https://chat.developer.gov.bc.ca/channel/sso?msg=hWAzCD7GMM7Wyy2q7) |
+| October | 4 | 12m 31s        | 16m 37s      | oct 5, Oct 12 Oct 23 Oct 27|
+| November | 0 | 0       | 0   | 0|
+| December| 0 | 0       | 0   | 0|
+
+
+#### P3
+| Month      | Number of Alerts | Acknowledge Time | Response Time    |
+| :---        |     :----:   |   :----:   |          ---: |
+| June      |  30 | 7m 32s       | 27m 23ss  |
+| July   | 2 |10m 55s   | 10m 58s      |
+| August   | 3 | 6m 5s       | 6m 34s      |
+| sept | 4 |3m 15s | 1 h 18m 46s | |
+| Oct   |  | |    |
+| Nov   |  | |    |
+| Dec   | 2 | 9m 8s|  20m 59s  |
+
+
+#### P4
 | Month      | Number of Alerts | Acknowledge Time | Response Time    |
 | :---        |     :----:   |   :----:   |          ---: |
 | June      |  27 | 14m 9s       | 15m 50s  |
