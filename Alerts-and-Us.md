@@ -138,8 +138,8 @@ Pathfinder Team commits to acknowledging issue within 15 -30 mins and resolving 
 | May      |  3  | 3m14      | 3m14 | related to silver openshift upgrade  |
 | June     |  3  | 2m26      | 2m55 | 1 silver alert, gold upgrade on June 12 |
 | July     |  0  | 0m00s      | 0m00s | Ops genie did trigger some call out alerts but they were unrelated to stability. |
-
-
+| August |  0 | 0       | 0| NA|
+| September |  1 | 21s       | 21s| Not a real alert, call came in|
 #### Priority 4 aka Low Impact to Service -- 
 Pathfinder Team commits to acknowledging issue within 15 -30 mins and resolving as quickly as possible
 ##### P4
