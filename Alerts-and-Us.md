@@ -109,6 +109,16 @@ Join our monthly open demos as we share where we are going.
 
 # Metrics
 
+## Historic Uptime
+
+### Gold Keycloak SSO Prod End User Access Uptime 
+| Month | Downtime |
+|May 2023| 35m58s|
+|June 2023|0|
+|July 2023|0|
+|August 2023|0|
+|September 2023| 0|
+
 ## 2023
 ### Incidents
 #### Priority 1 aka Critical Impact to Service -- no end users can log into their apps connected to keycloak
