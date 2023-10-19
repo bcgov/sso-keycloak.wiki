@@ -116,10 +116,24 @@ Join our monthly open demos as we share where we are going.
 | -------- | ------- |
 | January 2023 | 41m 6s |
 | February 2023 | 36m 21s |
+| March | 0 |
 | April 2023 | 1h5m30s |
 | May 2023 | 35m58s |
 | June 2023 | 0 |
 | July 2023 | 0 |
+| August 2023 | 0 |
+| September 2023 | 0 |
+
+### Gold KeyCloak SSO Prod and IDIR siteminder Uptime 
+| Month | Downtime |
+| -------- | ------- |
+| January 2023 | 1h0m18s |
+| February 2023 | 38m12 |
+| March | 50m58s |
+| April 2023 | 1h13m51s |
+| May 2023 | 1h38m45s |
+| June 2023 | 0 |
+| July 2023 | 6m 43s |
 | August 2023 | 0 |
 | September 2023 | 0 |
 
