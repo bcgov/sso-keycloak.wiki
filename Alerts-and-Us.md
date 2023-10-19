@@ -113,6 +113,7 @@ Join our monthly open demos as we share where we are going.
 
 ### Gold Keycloak SSO Prod End User Access Uptime 
 | Month | Downtime |
+| -------- | ------- |
 | May 2023 | 35m58s |
 | June 2023 | 0 |
 | July 2023 | 0 |
