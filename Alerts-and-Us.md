@@ -123,6 +123,8 @@ Pathfinder Team commits to acknowledging issue within 15 -20 mins and resolving 
 | May      |  21 | 6m08s       | 20m57s| May 24 CPU surge that may have been caused by logging, May 28 STMS work triggered timeouts |
 | June     |  1 | 0m01s       | 0m01s| June 12: CPU spike over 5, not outage, Gold Upgrade Day |
 | July     |  2 | 0m31s       | 4m09s| July 28: CPU spike over 5, and Idir login failure. Caused by CPU surge in the Keycloak Pods, discussion with RedHat to resolve root cause |
+| August |  1 | 0m39s       | 3m28s| Aug 1: Uptime failed check, carryover from July outage|
+| September|  0 | 0       | 0| NA|
 
 #### Priority 3 aka Moderate Impact to Service --
 Pathfinder Team commits to acknowledging issue within 15 -30 mins and resolving as quickly as possible
