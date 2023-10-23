@@ -111,6 +111,12 @@ Join our monthly open demos as we share where we are going.
 
 ## Historic Uptime
 
+The uptime for a given alert over a range by using a custom range on the alert screen:
+![image](https://github.com/bcgov/sso-keycloak/assets/9705602/d7c3492b-af1f-451d-bcec-f415d563a0ef)
+Uptime will calculate the total downtime for the alert
+![image](https://github.com/bcgov/sso-keycloak/assets/9705602/7892e68c-8534-4f56-87d9-1a42aac60003)
+
+
 ### Gold Keycloak SSO Prod End User Access Uptime 
 | Month | Downtime |
 | -------- | ------- |
