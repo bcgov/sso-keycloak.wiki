@@ -42,10 +42,11 @@ Visit [this page](https://github.com/bcgov/sso-keycloak/discussions/136) to unde
 
 ### OIDC 101
 #### Links and material from August 2023 Iteration on OIDC Learning
-Example Repo: https://github.com/bcgov/keycloak-example-apps 
-<<PPTs from Jon and Nithin>>
+[Example Repository](https://github.com/bcgov/keycloak-example-apps )
 
-[oidc-oauth-presentationk-beta.pptx](https://github.com/bcgov/sso-keycloak/files/12422946/oidc-oauth-presentationk-beta.pptx)
+[Our videos](https://www.youtube.com/playlist?list=PL9CV_8JBQHirMRjBk62jeYUE_MpE4unU8)
+[Nithin's ppt](TBD)
+[Powerpoint of OIDC and OAuth](https://github.com/bcgov/sso-keycloak/files/12422946/oidc-oauth-presentationk-beta.pptx)
 
 The following links are a good introduction or refresher to the OIDC standard.
 - [SAML2 vs JWT: Understanding OpenID Connect Part 1](https://medium.com/@robert.broeckelmann/saml2-vs-jwt-understanding-openid-connect-part-1-fffe0d50f953)
