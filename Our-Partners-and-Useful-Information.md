@@ -48,9 +48,11 @@ Please use a private browser by either using incognito or clearing your cache.
 
 Please ensure you have tested with an incognito browser as mentioned above. If it is still an issue, reachout to use on [rocketchat](https://chat.developer.gov.bc.ca/channel/sso)
 
-## Digital Credential 
+## Digital Credential Configuration
 
-More to come
+This defines which credential (or combinations of credentials) will be requested at user authentication. 
+
+Please work with the DITP team ditp.support@gov.bc.ca to define whether an existing configuration can be used, or a new one should be created for the specific use-case. Additionally, some best practices that need to be implemented at the application level can be found [here](https://github.com/bcgov/vc-authn-oidc/blob/main/docs/BestPractices.md)
 
 ## BC Service Card Integration
 <br>
