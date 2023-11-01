@@ -1,5 +1,7 @@
 <br>
+We are in a transition, please visit us here https://bcgov.github.io/sso-docs/category/integrating-your-application
 
+The section below will be deleted before December 31 2023
 
 ## Table of Contents
 - [Introduction to key concepts and terms (newbie guide)](#Introduction-to-key-concepts-and-terms)
