@@ -177,7 +177,7 @@ Pathfinder Team commits to acknowledging issue within 15 -30 mins and resolving 
 | July     |  0  | 0m00s      | 0m00s | Ops genie did trigger some call out alerts but they were unrelated to stability. |
 | August |  0 | 0       | 0| NA|
 | September |  1 | 21s       | 21s| Not a real alert, call came in|
-| October|  2 | 45m32s       | 46m03s| Oct 16 CPU spike causing lag on login (end-users still able to log in, system slow) Oct 18 short uptime misfire in alerting |
+| October|  2 | 45m32s       | 46m03s| Not real alerts, came in from the call system |
 
 #### Priority 4 aka Low Impact to Service -- 
 Pathfinder Team commits to acknowledging issue within 15 -30 mins and resolving as quickly as possible
@@ -193,6 +193,7 @@ Pathfinder Team commits to acknowledging issue within 15 -30 mins and resolving 
 | July      |  12 | 2m41s      | 5m41s | July 5, July 11, July 25 - backup PV size warning, July 27 and 28 Had 'low pod' and 'cpu spike' warnings.  Resolved by cycling the pods.  Discussions with Redhat resolved the root issue.  |
 | August |  0 | 0       | 0| NA|
 | September |  7 | 1m24s       | 1m25s| Backup DB at 60% the other 6 were ready pods low, triggered during a keycloak pod roll over manually triggered|
+| October|  14 | 17m03s       | 17m17s| 8 dev or test uptime alerts, 6 ready pod low alerts for prod (natural part of cycling pods) |
 
 
 
