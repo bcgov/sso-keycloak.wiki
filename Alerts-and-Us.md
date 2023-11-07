@@ -129,6 +129,7 @@ Uptime will calculate the total downtime for the alert
 | July 2023 | 0 |
 | August 2023 | 0 |
 | September 2023 | 0 |
+| October 2023 | 0h27m2s |
 
 ### Gold KeyCloak SSO Prod and IDIR siteminder Uptime 
 | Month | Downtime |
@@ -142,6 +143,7 @@ Uptime will calculate the total downtime for the alert
 | July 2023 | 6m 43s |
 | August 2023 | 0 |
 | September 2023 | 0 |
+| October 2023 | 0h35m25s |
 
 ## 2023
 ### Incidents
@@ -159,6 +161,7 @@ Pathfinder Team commits to acknowledging issue within 15 -20 mins and resolving 
 | July     |  2 | 0m31s       | 4m09s| July 28: CPU spike over 5, and Idir login failure. Caused by CPU surge in the Keycloak Pods, discussion with RedHat to resolve root cause |
 | August |  1 | 0m39s       | 3m28s| Aug 1: Uptime failed check, carryover from July outage|
 | September|  0 | 0       | 0| NA|
+| October|  3 | 2m12s       | 19m55s| Oct 16 CPU spike causing lag on login (end-users still able to log in, system slow) Oct 18 short uptime misfire in alerting |
 
 #### Priority 3 aka Moderate Impact to Service --
 Pathfinder Team commits to acknowledging issue within 15 -30 mins and resolving as quickly as possible
@@ -174,6 +177,8 @@ Pathfinder Team commits to acknowledging issue within 15 -30 mins and resolving 
 | July     |  0  | 0m00s      | 0m00s | Ops genie did trigger some call out alerts but they were unrelated to stability. |
 | August |  0 | 0       | 0| NA|
 | September |  1 | 21s       | 21s| Not a real alert, call came in|
+| October|  2 | 45m32s       | 46m03s| Oct 16 CPU spike causing lag on login (end-users still able to log in, system slow) Oct 18 short uptime misfire in alerting |
+
 #### Priority 4 aka Low Impact to Service -- 
 Pathfinder Team commits to acknowledging issue within 15 -30 mins and resolving as quickly as possible
 ##### P4
