@@ -2,7 +2,7 @@ Here's an overview of our Service Levels and Metrics on our acknowledge and resp
 # Service Levels
 We often get questions about our Service Level Agreement and over the years we've come to realize the answer is not that simple. This an attempt to plain language the our Service Levels, other systems that impact our SLA as we are a subset of a larger system, our approach to keeping systems stable and reliable, and our future thinking.
 
-### What is our Service
+## What is our Service
 Our service, the Pathfinder SSO ensures that our Keycloak server acts as an Open ID Connect [OIDC](https://openid.net/connect/) based Identity Provider, mediating with an enterprise user directory or 3rd-party SSO providers for identity information and applications via standards-based tokens and identity assertions.
 
 Specifically, we make use of the Red Hat SSO v 7.6.1.GA
@@ -34,7 +34,7 @@ We have a healthy relationship with our Access Directory Management Services (AD
 
 
 
-**Our Service Level Target 2023**
+### Our Service Level Target 2023
 
 Working as DevOps Agile team maintaining high system availability and reliability is paramount to our Service Levels.
 
@@ -50,7 +50,7 @@ This is SLA is is based on the highest SLA for the services we rely on.
 
 99.9 translates to 40 min of downtime/outage mode a month
 
-**Service Level Defined**
+#### Service Level Defined
 As of writing (April 2023) we define our service levels as:
 
 •	Our service is available 24/7, except during planned outages within the Kamloops and Calgary data centres. Planned outages are communicated through [RocketChat](https://chat.developer.gov.bc.ca/channel/sso) 
@@ -89,7 +89,7 @@ When a change occurs on our service, we will provide notification in advance in 
 **Medium/Major changes** are announced five (5) business days in advance in the [Rocket.Chat #sso channel.](https://chat.developer.gov.bc.ca/channel/sso)  channel. An example of a medium change is an upgrade to the keycloak version number, with limited impacts.
 
 
-**Uptime**
+##### Our Service Uptime
 
 We do make use of uptime monitoring to help report out on our service levels. We monitor 3 things with uptime:
 1.	Is our service up?
