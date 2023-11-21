@@ -95,6 +95,9 @@ We do make use of uptime monitoring to help report out on our service levels. We
 1.	Is our service up?
 2.	Can any user get in?
 3.	Can a user affiliated with an identity provider ie IDIR user get in?
+
+
+
 [See more details](https://uptime.com/statuspage/bcgov-sso-gold)
 
 **Cost**
