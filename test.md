@@ -1,147 +1,41 @@
-<br>
-We are in a transition, please visit us here https://bcgov.github.io/sso-docs/category/integrating-your-application
 
-The section below will be deleted before December 31 2023
+Once your request has been completed, you will be able to download your installation file for each environment. It includes the client information to set up your SSO configuration.
 
-## Table of Contents
-- [Introduction to key concepts and terms (newbie guide)](#Introduction-to-key-concepts-and-terms)
-- [Openshift Clusters](#openshift-clusters)
-  - [RedHat SSO Version](#redhat-sso-version)
-- [Environments and Accounts](#Environments-and-accounts)
-  - [IDIR & GitHub Accounts](https://github.com/bcgov/sso-keycloak/wiki/Using-Your-SSO-Client#idir--github-accounts)
-  - [BCeID Accounts](#bceid-accounts)
-- [Technical Details](#technical-details)
-  - [OIDC Setup and Keycloak's Authentication Flow](#oidc-setup-and-keycloaks-authentication-flow)
-  - [Confidential vs Private Client](#confidential-vs-private-client)
-  - [Using PKCE](#using-pkce)
-  - [Select a Usecase](#usecases)
-- [Setting Up your Redirect URIs](#setting-up-your-redirect-uris)
-  - [Specifying redirect uris are important](#specifying-redirect-uris-are-important)
-  - [Valid Redirect URIs](#valid-redirect-uris)
-  - [Public Clients and Web Origins](#public-clients-and-web-origins)
-- [Setting Up your Keycloak Client](#setting-up-your-keycloak-client)
-  - [Installation JSON](#installation-json)
-  - [Connecting to Keycloak using an adapter](#connecting-to-keycloak-using-an-adapter)
-  - [Connecting without an adapter](#connecting-without-an-adapter)
-  - [Specifying an IDP to bypass the Keycloak login page](#specifying-an-idp-to-bypass-the-keycloak-login-page)
-  - [A few notes on security](#a-few-notes-on-security)
-  - [A note on redirect URIs](#a-note-on-redirect-uris)
-  - [Advanced/Additional Settings](#advanced-settings)
-- [CSS Account API](#css-api)
-- [Dos and Don'ts](#dos-and-donts)
-  - [Do Not Call the KeyCloak API on Every Request](#do-not-call-the-keycloak-api-on-every-request)
-  - [Do Not Load Test in Production](#do-not-load-test-in-production)
-  - [Do Protect the Client Secret (Confidential Client Only)](#do-protect-the-client-secret-confidential-client-only)
-  - [Do Carefully Manage Your List of Valid Redirect URIs](#do-carefully-manage-your-list-of-valid-redirect-uris)
-  - [Do Skip the KeyCloak Login Page](#do-skip-the-keycloak-login-page)
-  - [Do Validate the IDP in the JWT](#do-validate-the-idp-in-the-jwt)
+- an example Installation JSON for `confidential` client types
 
----
-### Introduction to key concepts and terms
+```json
+{
+  "realm": "<standard_realm_name>",
+  "auth-server-url": "https://<env>.loginproxy.gov.bc.ca/auth/",
+  "ssl-required": "external",
+  "resource": "<client_id>",
+  "credentials": {
+    "secret": "<client_secret>"
+  },
+  "confidential-port": 0
+}
+```
 
-Visit our [discussions page](https://github.com/bcgov/sso-keycloak/discussions/136) to understand key concepts and terms as you make use of our Self Service application to integrate your digital application with a with BC government approved login option.
+- an example Installation JSON for `public` client types
 
-### Openshift Clusters
-In mid 2022, we moved our keycloak instance from the Platform Services **Silver Openshift cluster** to their **Gold Openshift cluster**. As of June 15, 2023, all of our services will live in Gold.
+```json
+{
+  "realm": "<standard_realm_name>",
+  "auth-server-url": "https://<env>.loginproxy.gov.bc.ca/auth/",
+  "ssl-required": "external",
+  "resource": "<client_id>",
+  "public-client": true,
+  "verify-token-audience": true,
+  "use-resource-role-mappings": true,
+  "confidential-port": 0
+}
+```
 
-As part of the [Private Cloud Platform Openshift community](https://cloud.gov.bc.ca/private-cloud/) our service sits in the Gold Cluster which enables us to ensure our service is up 24/7. [Check out our up-to-date system health](https://uptime.com/s/bcgov-sso-gold) 
+- The main difference between `confidential` and `public` clients is that `confidential` clients require `client secret`.
 
-#### Redhat SSO Version
+#### Connecting to Keycloak using an adapter
 
-Gold Current Version:  7.6.1.GA
+After having your `Installation JSON`, you can setup your application quickly using the Keycloak adapters. Keycloak has adapters for a number of languages, including java, javascript and C#. For a list of adapters and instructions on how to connect see [here](https://www.keycloak.org/docs/latest/securing_apps/index.html#openid-connect).
 
-decommissioned - Silver Current Version: 7.4.9.GA
-
-
-For Red Hat SSO & Keycloak version information, please see this link: https://access.redhat.com/articles/2342881
-
-
-### Environments and Accounts
-
-You will have a Pathfinder SSO client in each of the DEV, TEST and PROD servers. Assuming you have a DEV, TEST, and PROD environments for your application, this should give you the decoupling you need to set up each environment up with its own login context. 
-
-##### IDIR & GitHub Accounts
-
-For IDIR and GitHub, your users will use "real" credentials in all three environments. 
-
-##### BCeID Accounts
-
-
-**With our GOLD Service** - please ensure you have BCeID accounts mapped to the correct BCeID environment listed below. For questions on test accounts, please reach out to our IDIM partners at idim.consulting@gov.bc.ca or visit [BC Gov Stack Overflow](https://stackoverflow.developer.gov.bc.ca/questions/704)
-
-| SSO CSS APP GOLD        | BCeID Env           | Visual Clue          |
-| ------------- |:-------------:| :-----: |
-| DEV     | BCeID DEV| ![image](https://user-images.githubusercontent.com/56739669/182436774-ec4f6853-9bb7-4ad7-bc2d-3422e3b8e1f3.png) |
-| TEST      | BCeID TEST       |   ![image](https://user-images.githubusercontent.com/56739669/182436317-68624f41-3889-4127-9440-20d7ec09da48.png) |
-| PROD | BCeID PROD      |    ![image](https://user-images.githubusercontent.com/56739669/182436489-5e66b419-d3ad-4f33-b38b-92b6db6dd467.png) |
-
-
-
-** Note : If you want to point other instances of your application to your clients (such as ephemeral instances that are spun up for pull request validation or something), feel free to use DEV and TEST (but you will have to have valid redirect URIs configured for those instances).
-
-### Technical Details
-
-##### OIDC Setup and Keycloak's Authentication Flow
-
-All clients of Pathfinder SSO will use _Authorization Code Flow_. This is the modern, recommended OIDC setup for web applications and mobile applications.
-
-##### Confidential vs Public Client
-
-When requesting a new client you can specify whether you want it set up as a _Confidential_ client or you want it set up as a _Public Client with PKCE_.
-
-With a confidential client, the back-end component securely stores an application secret that allows it to communicate with the KeyCloak server to facilitate the OIDC authentication process. 
-
-A public client is slightly less secure because there is no secret, but this configuration is required by some architectures and is supported as well. Public clients can use PKCE (Proof Key for Code Exchange) as a more secure flow.
-
-PKCE provides dynamic client secrets, meaning your app’s client secrets can stay secret (even without a back end for your app). PKCE is better and more secure than the implicit flow (AKA the “token flow”). If you’re using the implicit flow, then you should switch to PKCE. If you use an implicit flow to authorize your Dropbox app, then PKCE is a better, more secure replacement, and you should no longer use implicit flow.
-
-See the diagram below for use cases where each option is appropriate.
-
-![public-confidential](https://user-images.githubusercontent.com/37274633/142315233-b376b29c-4763-466c-8578-536d8f3a2ee2.png)
-
-#### Using PKCE
-
-The javascript adapter for keycloak has built-in support for using PKCE. See the documentation under the init method [here](https://www.keycloak.org/docs/latest/securing_apps/#methods), specifically the `pkceMethod`. For example, when initializing the adapter you can call `keycloak.init({ pkceMethod: 'S256' })` to use PKCE. Use the 'S256' method for you public client.
-
-If not using the adapter, you can use a custom implementation. This will require 4 steps:
-
-1. Create a `code_verifier` (cryptographically secure string)
-2. Hash the code verifier with the SHA256 method to create a `code_challenge`
-3. Send the code challenge and code challenge method (S256) as query parameters when redirecting users to the authorization endpoint
-4. When exchanging the received code for an access token, send the initial `code_verifier` to ensure your application initiated the current exchange.
-
-For an example of a custom PKCE implementation, see [here](https://github.com/bcgov/sso-requests/blob/dev/app/utils/openid.ts#L20) for generating the authentication URL and [here](https://github.com/bcgov/sso-requests/blob/dev/app/utils/openid.ts#L49) for exchanging the received code for an access token.
-
-#### Usecases 
-
-**Browser Login** - A web based application requiring a login component
-
-**Service Account** - A service account is a digital identity used by an application software or service to interact with other applications or the operating system. They are often used for machine to machine communication (M2M), for example for application programming interfaces (API).
-
-**Browser Login and Service Account** - A combination of the above
-
-
-### Setting Up your Redirect URIs
-
-#### Specifying redirect URIs are important
-
-It is important to register redirect URIs as specifically as possible to prevents _bad guys_ from accessing your client and obtaining your users' information.
-
-- Please see [here](https://www.keycloak.org/docs/latest/server_admin/index.html#unspecific-redirect-uris_server_administration_guide) for more detail.
-
-#### Valid Redirect URIs
-
-Redirect URI(s) is a required field to enable `standard OpenID Connect redirect based authentication` with authorization code. In terms of OpenID Connect or OAuth2 specifications, this enables support of 'Authorization Code Flow' for this client.
-
-- Wildcards (\*) are commonly used to allow `dynamical redirect URIs` and can be added at the end of a URI only, i.e. http://host.com/*
-- For local dev environment, `localhost` URIs can be used, i.e. http://localhost:3000/*
-
-To learn more about our format, [visit our redirect URI format page](https://github.com/bcgov/sso-keycloak/wiki/CSS-App-Valid-Redirect-URI-Format)
-
-#### Public Clients and Web Origins
-The redirect URIs will be copied over to Keycloak Web Origins setup. In addition, adding ‘+’ to permit all origins of Valid Redirect URIs
-
-
-### Setting Up your Keycloak Client
-
-##### Installation JSON
+- There are example applications available to demonstrate integrating with Keycloak [here](https://github.com/bcgov/keycloak-example-apps)
+- In most cases, it does not require any additional information than the `Installation JSON` you can download.
