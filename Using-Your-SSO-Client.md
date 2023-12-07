@@ -150,34 +150,6 @@ Once your request has been completed, you will be able to download your installa
 
 - an example Installation JSON for `confidential` client types
 
-```json
-{
-  "realm": "<standard_realm_name>",
-  "auth-server-url": "https://<env>.loginproxy.gov.bc.ca/auth/",
-  "ssl-required": "external",
-  "resource": "<client_id>",
-  "credentials": {
-    "secret": "<client_secret>"
-  },
-  "confidential-port": 0
-}
-```
-
-- an example Installation JSON for `public` client types
-
-```json
-{
-  "realm": "<standard_realm_name>",
-  "auth-server-url": "https://<env>.loginproxy.gov.bc.ca/auth/",
-  "ssl-required": "external",
-  "resource": "<client_id>",
-  "public-client": true,
-  "verify-token-audience": true,
-  "use-resource-role-mappings": true,
-  "confidential-port": 0
-}
-```
-
 - The main difference between `confidential` and `public` clients is that `confidential` clients require `client secret`.
 
 #### Connecting to Keycloak using an adapter
