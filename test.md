@@ -1,4 +1,4 @@
-```json
+```
 {
   "realm": "<standard_realm_name>",
   "auth-server-url": "https://<env>.loginproxy.gov.bc.ca/auth/",
@@ -13,7 +13,7 @@
 
 - an example Installation JSON for `public` client types
 
-```json
+```
 {
   "realm": "<standard_realm_name>",
   "auth-server-url": "https://<env>.loginproxy.gov.bc.ca/auth/",
