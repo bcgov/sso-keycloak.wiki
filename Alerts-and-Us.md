@@ -167,6 +167,8 @@ Pathfinder Team commits to acknowledging issue within 15 -20 mins and resolving 
 | August |  1 | 0m39s       | 3m28s| Aug 1: Uptime failed check, carryover from July outage|
 | September|  0 | 0       | 0| NA|
 | October|  3 | 2m12s       | 19m55s| Oct 16 CPU spike causing lag on login (end-users still able to log in, system slow) Oct 18 short uptime misfire in alerting |
+| November|  4 | 5m18s       | 10m0s| Nov 7 had three Sysdig Alerts about CPU spikes/patroni pods low, no outage.  Nov 22 had an IDIR uptime outage (service stayed up) |
+
 
 #### Priority 3 aka Moderate Impact to Service --
 Pathfinder Team commits to acknowledging issue within 15 -30 mins and resolving as quickly as possible
@@ -183,6 +185,7 @@ Pathfinder Team commits to acknowledging issue within 15 -30 mins and resolving 
 | August |  0 | 0       | 0| NA|
 | September |  1 | 21s       | 21s| Not a real alert, call came in|
 | October|  2 | 45m32s       | 46m03s| Not real alerts, came in from the call system |
+|  November | 5 | 2m36s | 4m7s | All alerts related to the Nov 7 upgrade, no outage on that day |
 
 #### Priority 4 aka Low Impact to Service -- 
 Pathfinder Team commits to acknowledging issue within 15 -30 mins and resolving as quickly as possible
@@ -199,7 +202,7 @@ Pathfinder Team commits to acknowledging issue within 15 -30 mins and resolving 
 | August |  0 | 0       | 0| NA|
 | September |  7 | 1m24s       | 1m25s| Backup DB at 60% the other 6 were ready pods low, triggered during a keycloak pod roll over manually triggered|
 | October|  14 | 17m03s       | 17m17s| 8 dev or test uptime alerts, 6 ready pod low alerts for prod (natural part of cycling pods) |
-
+| November |  15 | 4m52s       | 5m50s| 2 Uptime idir outages on Nov 22 (service stayed up), 13 from Nov 7 upgrade, no outage  |
 
 
 ### Total mins of outages
