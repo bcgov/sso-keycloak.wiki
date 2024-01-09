@@ -134,6 +134,7 @@ Uptime will calculate the total downtime for the alert
 | September 2023 | 0 |
 | October 2023 | 0h27m2s |
 | November 2023| 0s |
+| December 2023| 0s |
 
 ### Gold KeyCloak SSO Prod and IDIR siteminder Uptime 
 | Month | Downtime |
@@ -149,6 +150,7 @@ Uptime will calculate the total downtime for the alert
 | September 2023 | 0 |
 | October 2023 | 0h35m25s |
 | November 2023| 0h25m28s |
+| December 2023| 0h06m18s |
 
 ## 2023
 ### Incidents
