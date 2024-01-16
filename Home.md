@@ -1,5 +1,7 @@
 # SSO Pathfinder Knowledge Base 
->If you are intending to use the Pathfinder SSO service in order to provide authentication for your application, the SSO Pathfinder Knowledge Base is for you. You are in the right place. 
+
+> [!IMPORTANT] 
+> **We are moving to our documentation to [DevHub](https://mvp.developer.gov.bc.ca/docs/default/component/css-docs) and will be archiving this wiki in the future. Please see our new docs there for up-to-date information.**
 
 **>Get started now for your self serve experience to our [common hosted single sign on app](https://bcgov.github.io/sso-requests)**
 
